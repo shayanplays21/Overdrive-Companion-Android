@@ -2,7 +2,9 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:allowBackup="false"
-        android:label="Overdrive"\n        android:icon="@drawable/ic_overdrive"\n        android:roundIcon="@drawable/ic_overdrive"
+        android:label="Overdrive"
+        android:icon="@drawable/ic_overdrive"
+        android:roundIcon="@drawable/ic_overdrive"
         android:theme="@style/AppTheme"
         android:usesCleartextTraffic="false">
         <activity
