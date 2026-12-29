@@ -21,7 +21,7 @@ public class MainActivity extends Activity {
         "function clean(){" +
         "if(!document.getElementById('od-companion-clean-style')){" +
         "var s=document.createElement('style');s.id='od-companion-clean-style';" +
-        "s.textContent='header,nav,[role=banner],.site-header,.site-nav,.navbar,.top-nav,footer,[role=contentinfo],.adsbygoogle,ins.adsbygoogle,[id^=google_ads],[id*=ad-container],[class*=ad-container],[id*=advert],[class*=advert],iframe[src*=doubleclick],iframe[src*=googlesyndication]{display:none!important;visibility:hidden!important;height:0!important;min-height:0!important;}';" +
+        "s.textContent='header,[role=banner],.site-header,.site-nav,.navbar,.top-nav,footer,[role=contentinfo],.adsbygoogle,ins.adsbygoogle,[id^=google_ads],[id*=ad-container],[class*=ad-container],[id*=advert],[class*=advert],iframe[src*=doubleclick],iframe[src*=googlesyndication]{display:none!important;visibility:hidden!important;height:0!important;min-height:0!important;}';" +
         "(document.head||document.documentElement).appendChild(s);}" +
         "document.querySelectorAll('a,button').forEach(function(e){" +
         "var t=(e.innerText||e.getAttribute('aria-label')||'').trim().toLowerCase();" +
